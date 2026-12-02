@@ -8,7 +8,10 @@ description: Web sitesi / landing / portföy yapılacağında ANA giriş. Kütü
 ## Ne zaman
 Kullanıcı bir web sitesi, landing, portföy, kurumsal site, redesign ya da "şu siteyi beğendim, benzerini/daha iyisini yap" istediğinde. Diğer web skill'leri (landing-page, premium-site-metni, site-ve-yetenek-kopyalama, $10K akışı…) bu hattın **aşamalarıdır**; önce bu skill yol seçer, sonra onları çağırır.
 
-Tam harita, 12 reponun kartları, kurulum komutları ve dürüst sınırlar: `web-sitesi-yapimi/Web Sitesi Yetenek Hattı — Tüm Araçlar Tek Yerde.md`
+**İlk iş bu iki dosyayı oku** (her projeden erişilir, mutlak yol):
+- Harita + 12 repo kartı + kurulum komutları + dürüst sınırlar: `/Users/ozeripek/Desktop/Obsidian/skills and  blueprints library/web-sitesi-yapimi/Web Sitesi Yetenek Hattı — Tüm Araçlar Tek Yerde.md`
+- Adım adım uygulama (komut ikizi): `/Users/ozeripek/Desktop/Obsidian/skills and  blueprints library/project mdleri/web-saas/web-sitesi-yapim-hatti.md`
+- Diğer kütüphane yetenekleri: `/Users/ozeripek/Desktop/Obsidian/skills and  blueprints library/skill-kutuphanesi/` ve `/Users/ozeripek/Desktop/Obsidian/skills and  blueprints library/project mdleri/`
 
 ## Süreç (8 aşama)
 0. **Brief & metin** — `premium-site-metni` (tam site) ya da `donusum-landing` (tek hedef). Metin tasarımdan önce.
