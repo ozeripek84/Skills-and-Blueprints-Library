@@ -1,6 +1,6 @@
 ---
 tags: [moc, referans, dis-kaynak]
-guncelleme: 2026-10-18
+guncelleme: 2026-12-02
 ---
 
 # 🌍 Dış Kütüphaneler — İngilizce Referans Repo'ları
@@ -36,6 +36,8 @@ git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/.cl
 > Yerel kopya `gstack/` referans/okuma için (bun + `./setup` ister; gerçek kullanım için yukarıdaki gibi `~/.claude/skills/`'e kurup `./setup` çalıştır). Bizim `lead-gen`/etik çizgimizle: `/browse`, `/scrape` ToS-uyumlu kullanılmalı.
 
 ---
+
+> 🌐 **Web tasarım repoları tek yerde (2026-12-02):** vault'a klonlanmayan 10 yeni repo (hallmark, site-clone, awesome-design-md, react-bits, oil-motion, animate, anymachine, blender-to-web, blueprint, juliobsz /awwwards+/jury) ve aşağıdaki vendor kopyaların hatta nereye oturduğu → [[Web Sitesi Yetenek Hattı — Tüm Araçlar Tek Yerde]]. ⚠️ Vendor kopyalar geride: impeccable kopyası 4.6.0 (güncel 4.13.0) · taste-skill kopyası v2.0.0 (güncel v2.5.1, artık tek skill; alt-skill'ler ayrı repolara taşındı). Kur komutları güncel sürümü çeker.
 
 ## 🎨 `ui-ux-pro-max-skill` — tasarım zekası skill'i (MIT, v2.5)
 Büyük tasarım müdahalesinde `/ui-ux-pro-max` ile çağrılan skill: **67 UI stili, 161 renk paleti, 57 font çifti, 99 UX kuralı, 25 grafik tipi, 15+ stack.** Jenerik AI tasarımından kurtarır. ([[$10K Web Sitesi — Claude Code Tasarım İş Akışı]] bunu kullanıyor.)

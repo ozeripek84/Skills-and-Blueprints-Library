@@ -1,6 +1,6 @@
 ---
 tags: [moc, home]
-guncelleme: 2026-10-18
+guncelleme: 2026-12-02
 ---
 
 # 🏠 Skills & Blueprints Kütüphanesi — Ana Sayfa
@@ -12,10 +12,10 @@ guncelleme: 2026-10-18
 
 | Harita | İçerik | Adet |
 |---|---|---|
-| [[Yetenekler MOC]] | TR skill + slash command çiftleri (kategori kategori) | **161** |
+| [[Yetenekler MOC]] | TR skill + slash command çiftleri (kategori kategori) | **162** |
 | [[Blueprints MOC]] | Hazır uygulama iskeletleri — tek-dosya + çok-dosyalı/klonlanabilir (`/kur` ile kurulur) | **24** |
 | [[Dış Kütüphaneler MOC]] | İngilizce GitHub repo'ları — 🏛️ **anthropics/skills** + ⭐ **gstack** + 🧭 **Karpathy** + tasarım (ui-ux-pro-max · impeccable · taste · emilkowalski) + 📣 **marketing-skills** (45) + 🎬 **topview** + 250+ skill | **11 repo** |
-| [[Web Sitesi Yapımı — MOC]] | 🌐 Site/web yapımı — yöntem + no-code üreticiler + tasarım, tek çatı | **7 rehber** |
+| [[Web Sitesi Yapımı — MOC]] | 🌐 Site/web yapımı — yöntem + no-code üreticiler + tasarım, tek çatı · ⭐ giriş: [[Web Sitesi Yetenek Hattı — Tüm Araçlar Tek Yerde\|Yetenek Hattı]] (tüm web yetenekleri + 12 dış repo, aşama aşama) | **8 rehber** |
 | [[Reklam — MOC]] | 📣 Ödemeli reklam tek çatı — strateji · rakip istihbaratı · kreatif (metin/görsel/video) · varış sayfası · ölçüm · outreach + ortak dürüstlük çizgisi | **7 katman** |
 
 ## 📚 Rehberler
@@ -36,7 +36,7 @@ guncelleme: 2026-10-18
 - 💼 [[İşletme Satın Alma (SBA-ETA) Playbook — dürüst kullanım (referans)]] — X'te viral "12 ayda maaşını değiştir → sıkıcı-kârlı iş satın al" 17 adımlı ETA playbook'u. **Prompt paketi değil** (yalnız 1 adım Claude). 🇹🇷 **En kritik uyarı:** finansman motoru (SBA %90 kredi, SMBmarket, ABD lender'ları) tümüyle ABD'ye özel, **Türkiye'ye geçmez** — sadece iskeleti uyarla. ⚠️ strateji gerçek ama romantize (kişisel garanti, sahibe-bağımlılık, GM maliyeti). ✅ Claude 6+ adımda kaldıraç: sektör listesi, outreach, DD soruları, finansal analiz. Zıttı → is-satis/sifirdan-is-kurma.
 - 📚 [[prompts.chat — Prompt Kütüphanesi MCP — dürüst değerlendirme (referans)]] — 174K★ açık kaynak prompt kütüphanesi (CC0) + MCP. **Yeni skill açılmadı.** Elle göz atmak ve görsel/video promptu için iyi. Videodaki "her istekte önce prompts.chat'e bağlan" **kuralı kurulmamalı**: test edilmemiş topluluk metni (CSV'de 2.773 prompt, ~%30'u 2022'nin "act as" kalıbı), her istekte ek token, enjeksiyon/tedarik zinciri riski, bu vault'un "önce buraya bak" kuralıyla çakışma. Persona prompt araştırması (EMNLP 2024) dahil.
 
-> 🌐 **Web sitesi mi yapacaksın?** Tüm site/web rehberleri (Yıldız Dikme, $10K, Lovable, Hostinger, Brila, Claude Design) artık tek çatıda: **[[Web Sitesi Yapımı — MOC]]**.
+> 🌐 **Web sitesi mi yapacaksın?** Önce **[[Web Sitesi Yetenek Hattı — Tüm Araçlar Tek Yerde]]** (brief → referans → tek tasarım yönü → hareket → 3D → inşa → denetim → yayın; impeccable · taste · hallmark · site-clone · DESIGN.md · react-bits · oil-motion · animate · blender-to-web · blueprint · /awwwards + /jury). Tüm rehberler: **[[Web Sitesi Yapımı — MOC]]**.
 
 ## 📦 Örnekler
 - [[ornekler/rusca-cocuk-ebook — Vmeste-veseleye (2-4 yas)|Örnek e-book: «Вместе — веселее!»]] — 2-4 yaş, RU + UA + kafiyeli, sayfa sayfa + görsel promptları.
@@ -64,8 +64,8 @@ guncelleme: 2026-10-18
 
 ## 📂 Klasör düzeni (olduğu gibi korundu)
 ```
-skill-kutuphanesi/   → 161 TR skill   (kısa öz · Claude otomatik seçer)
-project mdleri/      → 161 TR command (kodlu · /... ile sen çağırırsın)  [skill ile ikiz]
+skill-kutuphanesi/   → 162 TR skill   (kısa öz · Claude otomatik seçer)
+project mdleri/      → 162 TR command (kodlu · /... ile sen çağırırsın)  [skill ile ikiz]
 blueprints/          → 24 hazır uygulama (CLAUDE.md spec + kur.md)
 web-sitesi-yapimi/   → 🌐 site yapımı rehber+yöntem+araç (tek çatı) + MOC
 awesome-claude-skills-master/  → EN repo (Apache) — referans

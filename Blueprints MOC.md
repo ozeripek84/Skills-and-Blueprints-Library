@@ -1,6 +1,6 @@
 ---
 tags: [moc, blueprints]
-guncelleme: 2026-10-18
+guncelleme: 2026-12-02
 ---
 
 # 🧱 Blueprint'ler — Hazır Uygulama İskeletleri

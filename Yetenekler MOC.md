@@ -1,11 +1,11 @@
 ---
 tags: [moc, yetenekler]
-guncelleme: 2026-10-18
+guncelleme: 2026-12-02
 ---
 
 # 🧠 Yetenekler Haritası — Skill + Command
 
-> [[00 HOME|🏠 Ana sayfaya dön]] · Toplam **161 yetenek** · 17 kategori
+> [[00 HOME|🏠 Ana sayfaya dön]] · Toplam **162 yetenek** · 17 kategori
 > Her yetenek iki biçimde var: **⚙️ Skill** (Claude arka planda otomatik seçer) ve **▶️ Command** (`/...` ile sen açıkça çağırırsın). Aynı işin kısa ve detaylı (kodlu) hâli.
 
 ## Nasıl okunur
@@ -16,7 +16,7 @@ guncelleme: 2026-10-18
 ---
 
 
-## 🌐 Web / SaaS  ·  10 adet
+## 🌐 Web / SaaS  ·  11 adet
 
 | Yetenek | Ne işe yarar | Biçimler |
 |---|---|---|
@@ -30,6 +30,7 @@ guncelleme: 2026-10-18
 | **onboarding-flow** | Yeni kullanıcı onboarding wizard — multi-step form, progress. | [[skill-kutuphanesi/web-saas/onboarding-flow\|⚙️ skill]] · [[project mdleri/web-saas/onboarding-flow\|▶️ command]] |
 | **pricing-page** | Yüksek conversion fiyatlandırma sayfası (3 tier, FAQ, comparison). | [[skill-kutuphanesi/web-saas/pricing-page\|⚙️ skill]] · [[project mdleri/web-saas/pricing-page\|▶️ command]] |
 | **saas-mvp** | Sıfırdan 7 günde MVP SaaS uygulaması kurar (auth + payment + dashboard). | [[skill-kutuphanesi/web-saas/saas-mvp\|⚙️ skill]] · [[project mdleri/web-saas/saas-mvp\|▶️ command]] |
+| **web-sitesi-yapim-hatti** | Web sitesi / landing / portföy yapılacağında ANA giriş. Kütüphanedeki tüm web yeteneklerini + 12 dış repoyu (impeccable, taste, hallmark, site-clone, DESIGN.md, react-bits, oil-motion, animate, anymachine, blender-to-web, blueprint, /awwwards+/jury) 8 aşamalı hatta dizer; her aşamada doğru aracı seçtirir, tek tasarım yönü kuralını ve "bitti demeden denetim" kuralını uygular. | [[skill-kutuphanesi/web-saas/web-sitesi-yapim-hatti\|⚙️ skill]] · [[project mdleri/web-saas/web-sitesi-yapim-hatti\|▶️ command]] |
 
 ## 🤖 AI / Chatbot  ·  10 adet
 

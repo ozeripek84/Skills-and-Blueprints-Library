@@ -1,6 +1,6 @@
 ---
 tags: [moc, web-sitesi, tasarim]
-guncelleme: 2026-10-18
+guncelleme: 2026-12-02
 ---
 
 # 🌐 Web Sitesi Yapımı — Harita
@@ -8,6 +8,13 @@ guncelleme: 2026-10-18
 > [[00 HOME|🏠 Ana sayfaya dön]]
 > Site/web yapımıyla ilgili tüm **rehberler, yöntemler ve araç referansları** burada toplandı. "Müşteriye satılabilir bir site nasıl çıkar / hangi araçla / hangi prompt yöntemiyle" sorusunun tek giriş noktası.
 > Çalışan **iskeletler** (blueprint) ayrı klasörde duruyor ama aşağıdan linkli; **vendor tasarım skill'leri** de öyle.
+
+---
+
+## ⭐ ANA GİRİŞ — Yetenek Hattı
+**[[Web Sitesi Yetenek Hattı — Tüm Araçlar Tek Yerde]]** — kütüphanedeki tüm web yetenekleri + 12 dış repo (impeccable, taste, **hallmark**, **site-clone**, **awesome DESIGN.md**, **react-bits**, **oil-motion**, **animate**, **anymachine**, **blender-to-web**, **blueprint**, **/awwwards + /jury**) tek hatta: brief → referans → **tek** tasarım yönü → bileşen & hareket → 3D → inşa → **denetim** → yayın. Her repo için dürüst kart (lisans, ücret, sınır, video iddiası vs gerçek).
+Claude bunu otomatik izler: [[skill-kutuphanesi/web-saas/web-sitesi-yapim-hatti|⚙️ skill]] · [[project mdleri/web-saas/web-sitesi-yapim-hatti|▶️ /web-saas:web-sitesi-yapim-hatti]]
+> Aşağıdaki rehberler bu hattın parçaları; hangisinin ne zaman devreye girdiği orada yazılı.
 
 ---
 
@@ -19,6 +26,7 @@ guncelleme: 2026-10-18
 - **Yerel işletmeye tek-sayfa site** (Google Maps linkinden) → [[Brila — Google Maps'ten Yerel İşletme Sitesi (referans)]]
 - **Güçlü tasarım + zayıf performans sorununu çöz** → [[Claude Design — Tasarım Çıkar, Claude Code'da Optimize Et (referans)]]
 - **Claude Code'un tasarım zayıflığını ücretsiz araçla kapat** (görsel tasarla → MCP ile kodlat) → [[Stitch Metodu — Google Stitch + Claude Code (MCP) (referans)]]
+- **İşletme sitesi, müşteri hazır temayı görerek seçsin** → Hallmark (50 tema) · **tek satırdan ödül seviyesi site** → /awwwards · **sitemi Awwwards jürisi gibi puanla** → /jury · **beğendiğim sitenin teknik yapısı** → Site Clone `--analyze-only` → hepsi [[Web Sitesi Yetenek Hattı — Tüm Araçlar Tek Yerde|Yetenek Hattı]]'nda
 - **Sevdiğin bir sitenin/uygulamanın özelliğini kendi projene almak** (kaynak kodsuz; davranışı kopyala, kod/görsel/marka değil) → `araclar/site-ve-yetenek-kopyalama` (skill + `/araclar:site-ve-yetenek-kopyalama`, REA tersine mühendislik aracıyla)
 
 ---
